@@ -44,6 +44,7 @@ Repository for tracking my daily coding practice and LeetCode solutions.
 | [1393-capital-gainloss](https://github.com/Archita-26/LeetCode-Solutions/tree/master/1393-capital-gainloss) |
 | [1407-top-travellers](https://github.com/Archita-26/LeetCode-Solutions/tree/master/1407-top-travellers) |
 | [1484-group-sold-products-by-the-date](https://github.com/Archita-26/LeetCode-Solutions/tree/master/1484-group-sold-products-by-the-date) |
+| [1517-find-users-with-valid-e-mails](https://github.com/Archita-26/LeetCode-Solutions/tree/master/1517-find-users-with-valid-e-mails) |
 ## Array
 |  |
 | ------- |
