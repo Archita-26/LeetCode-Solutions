@@ -51,6 +51,7 @@ Repository for tracking my daily coding practice and LeetCode solutions.
 | ------- |
 | [0001-two-sum](https://github.com/Archita-26/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Archita-26/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Archita-26/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Archita-26/LeetCode-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Archita-26/LeetCode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Archita-26/LeetCode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -110,6 +111,7 @@ Repository for tracking my daily coding practice and LeetCode solutions.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Archita-26/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Archita-26/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Archita-26/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Archita-26/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3983-subsequence-after-one-replacement](https://github.com/Archita-26/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
@@ -164,6 +166,7 @@ Repository for tracking my daily coding practice and LeetCode solutions.
 ## Two Pointers
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Archita-26/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/Archita-26/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Rolling Hash
 |  |
